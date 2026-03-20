@@ -1,0 +1,36 @@
+artifact_path: dbfs:/databricks/mlflow-tracking/1293521083057572/logged_models/m-cbd53b91eb7f427e94fc03a3bcaf7a0d/artifacts
+databricks_runtime: client.5.1
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-cbd53b91eb7f427e94fc03a3bcaf7a0d
+model_size_bytes: 1400
+model_uuid: m-cbd53b91eb7f427e94fc03a3bcaf7a0d
+prompts: null
+run_id: 2024aa765bf643e5ba9620972a3bb0bb
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "integer", "name": "age", "required": true}, {"type": "double",
+    "name": "salary", "required": true}, {"type": "double", "name": "experience",
+    "required": true}, {"type": "double", "name": "salary_per_exp", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-03-20 08:29:22.274997'
